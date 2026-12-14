@@ -1,0 +1,6 @@
+{
+  "name": "T-Bill ROI",
+  "description": "Calculate Treasury Bill returns, yield breakdown, and multi-tenure maturity ladders for 91, 182, and 364 day T-Bills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">T-Bill ROI</string>
+    <string name="hero_title">T-Bill ROI Calculator</string>
+    <string name="hero_subtitle">Calculate your Treasury Bill return on investment</string>
+    <string name="label_investment_amount">Investment Amount (₹)</string>
+    <string name="hint_investment_amount">e.g. 100000</string>
+    <string name="label_maturity_period">Maturity Period</string>
+    <string name="tenure_91">91 Days</string>
+    <string name="tenure_182">182 Days</string>
+    <string name="tenure_364">364 Days</string>
+    <string name="label_yield_rate">T-Bill Yield (%)</string>
+    <string name="hint_yield_rate">e.g. 5.19</string>
+    <string name="helper_yield_rate">Enter the annualized yield rate for the T-Bill.</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="results_heading">Maturity Breakdown</string>
+    <string name="res_investment">Investment Amount</string>
+    <string name="res_tenure">Tenure</string>
+    <string name="res_rate">Rate of Return</string>
+    <string name="res_interest">Interest Earned</string>
+    <string name="res_total">Total Maturity Value</string>
+    <string name="error_invalid_amount">Enter an amount of ₹1,000 or more</string>
+    <string name="error_invalid_yield">Enter a valid yield between 0.01% and 50%</string>
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_ladder">Tenure Ladder</string>
+    <string name="tab_guide">T-Bill Guide</string>
+    <string name="footer_copyright">MoneyBank Analytics • Illustrative T-Bill Estimates</string>
+    <string name="cd_bank_logo">Treasury Bill Bank Emblem</string>
+    <string name="cd_theme_toggle">Toggle dark or light theme</string>
+    <string name="cd_reset_form">Reset calculator inputs</string>
+    <string name="cd_info_guide">Open T-Bill guide</string>
+</resources>
